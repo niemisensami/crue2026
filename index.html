@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Design Showcase</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-x: hidden; /* Prevent horizontal scrolling */
+        }
+
+        .scrollable-content {
+            width: 100vw; /* Full width of the viewport */
+            height: auto; /* Height will be determined by image and scrolling */
+            display: flex;
+            justify-content: center; /* Center horizontally */
+            background-color: #f0f0f0; /* Optional: adds a background color around the image */
+        }
+
+        .image-container {
+            width: 100%; /* Or a maximum width if you want letterboxing */
+            max-width: 1600px; /* Optional: caps the maximum width of the design */
+            height: auto;
+            position: relative;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block; /* Removes any default bottom margins */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scrollable-content">
+        <div class="image-container">
+            <img src="website_design.png" alt="Creative Cru Design Showcase">
+        </div>
+    </div>
+
+</body>
+</html>
